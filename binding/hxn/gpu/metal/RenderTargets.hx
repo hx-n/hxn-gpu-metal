@@ -3,7 +3,7 @@ package hxn.gpu.metal;
 
 /**
 	`RenderTargets` collects the attachments of a render pass: color attachments in order, and
-	an optional depth attachment. `CommandBuffer.render_encoder_with` begins the pass.
+	an optional depth attachment. `CommandBuffer.renderEncoderWith` begins the pass.
 **/
 @:build(hxn.Log.bind())
 class RenderTargets {
