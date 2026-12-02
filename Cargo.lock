@@ -30,8 +30,8 @@ dependencies = [
 
 [[package]]
 name = "hxn"
-version = "0.3.9"
-source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.9#562fc8b8bd214c7339baeea92c7aa7c0b7bffc9b"
+version = "0.3.18"
+source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256"
 dependencies = [
  "hxn-abi",
  "hxn-macros",
@@ -39,13 +39,13 @@ dependencies = [
 
 [[package]]
 name = "hxn-abi"
-version = "0.3.9"
-source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.9#562fc8b8bd214c7339baeea92c7aa7c0b7bffc9b"
+version = "0.3.18"
+source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256"
 
 [[package]]
 name = "hxn-future"
-version = "0.3.9"
-source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.9#562fc8b8bd214c7339baeea92c7aa7c0b7bffc9b"
+version = "0.3.18"
+source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256"
 dependencies = [
  "hxn-abi",
  "krio-core",
@@ -55,7 +55,7 @@ dependencies = [
 
 [[package]]
 name = "hxn-gpu-metal"
-version = "0.2.5"
+version = "0.2.6"
 dependencies = [
  "block2",
  "dispatch2",
@@ -71,8 +71,8 @@ dependencies = [
 
 [[package]]
 name = "hxn-macros"
-version = "0.3.9"
-source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.9#562fc8b8bd214c7339baeea92c7aa7c0b7bffc9b"
+version = "0.3.18"
+source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256"
 
 [[package]]
 name = "krio-core"
